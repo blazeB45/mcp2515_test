@@ -35,4 +35,4 @@ Arduino IDE with the ESP32 board package (`ESP32C3 Dev Module`, USB CDC On Boot:
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see the LICENSE file.

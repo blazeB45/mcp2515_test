@@ -1,5 +1,7 @@
 # MCP2515 test for ESP32-C3
 
+> **Full write-up:** [Testing an MCP2515 CAN module with an ESP32-C3: SPI check, loopback and listen-only](https://esp32-lab.techmediaconsulting.com/projects/mcp2515-esp32-c3-test/) on ESP32 Lab: what each test proves and how to read the results.
+
 A small Arduino sketch to test an MCP2515 CAN module on an ESP32-C3 before connecting it to a real bus: an SPI check, a loopback test, listen-only reception and a bitrate scan. It never transmits on a real bus; the only frames it sends are loopback frames, which stay inside the MCP2515.
 
 ## Tests
@@ -36,3 +38,10 @@ Arduino IDE with the ESP32 board package (`ESP32C3 Dev Module`, USB CDC On Boot:
 ## License
 
 MIT, see the LICENSE file.
+
+## More from ESP32 Lab
+
+- [ESP32-C3 and SN65HVD230 CAN module: why the Huawei R4850G2 did not answer, and how to test your module](https://esp32-lab.techmediaconsulting.com/projects/esp32-c3-sn65hvd230-can-test/)
+- [Control an Emerson R48-2000eR rectifier over CAN with an ESP32-C3 and MCP2515 to charge a LiFePO4 battery](https://esp32-lab.techmediaconsulting.com/projects/r48-2000e-can-charger/)
+
+All projects: <https://esp32-lab.techmediaconsulting.com/>
